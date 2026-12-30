@@ -1,6 +1,6 @@
 # Tabata Jahoda
 
-**Independent researcher and builder working on trustworthy AI-agent execution.**
+**Researcher and builder working on trustworthy AI-agent execution.**
 
 I study what final-answer evaluation misses when agents use tools, cross authorization boundaries, change state, and create external effects. My work connects evaluation methodology with applied systems: the same concepts should survive both a controlled experiment and a production workflow.
 
@@ -13,7 +13,7 @@ I study what final-answer evaluation misses when agents use tools, cross authori
 
 ## Nirmata
 
-**[Nirmata](https://github.com/thabatarj8-stack/nirmata)** is my independent pilot research program for evaluating AI agents from execution trajectories—not only final outputs.
+**[Nirmata](https://github.com/thabatarj8-stack/nirmata)** is my pilot research program for evaluating AI agents from execution trajectories—not only final outputs.
 
 | Explore | What you will find |
 |---|---|
@@ -43,11 +43,11 @@ Research materials are published in English and Brazilian Portuguese.
 
 ## Português
 
-**Pesquisadora independente e construtora de sistemas voltada à execução confiável de agentes de IA.**
+**Pesquisadora e construtora de sistemas voltada à execução confiável de agentes de IA.**
 
 Investigo o que a avaliação da resposta final não percebe quando agentes usam ferramentas, atravessam limites de autorização, alteram estados e produzem efeitos externos. Meu trabalho conecta metodologia de avaliação a sistemas aplicados: os mesmos conceitos precisam resistir tanto em um experimento controlado quanto em um fluxo de produção.
 
-O **[Nirmata](https://github.com/thabatarj8-stack/nirmata/blob/main/README.pt-BR.md)** é meu programa piloto independente de pesquisa sobre avaliação por trajetórias de execução, autoridade delegada e metodologias que preservam falhas.
+O **[Nirmata](https://github.com/thabatarj8-stack/nirmata/blob/main/README.pt-BR.md)** é meu programa piloto de pesquisa sobre avaliação por trajetórias de execução, autoridade delegada e metodologias que preservam falhas.
 
 - [Comece pelo projeto](https://github.com/thabatarj8-stack/nirmata/blob/main/README.pt-BR.md#comece-aqui)
 - [Leia os artigos em português](https://github.com/thabatarj8-stack/nirmata/tree/main/articles/pt-BR)
